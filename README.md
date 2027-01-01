@@ -1,5 +1,5 @@
 # Ethwork
-[![Downloads](https://img.shields.io/github/downloads/BlindZoneApps/ethwork-apk/total.svg?color=blue?style=flat)](https://BlindZoneApps/ethwork-apk/releases/latest) [![Version](https://img.shields.io/github/v/release/BlindZoneApps/ethwork-apk??color=bluelabel=version)](https://BlindZoneApps/ethwork-apk/releases)
+[![Downloads](https://img.shields.io/github/downloads/BlindZoneApps/ethwork-apk/total.svg?color=blue&style=flat)](https://github.com/BlindZoneApps/ethwork-apk/releases/latest) [![Version](https://img.shields.io/github/v/release/BlindZoneApps/ethwork-apk?color=blue&label=version)](https://github.com/BlindZoneApps/ethwork-apk/releases)
 
 Simple Android application for displaying all information about your system network interfaces and network netstat.
 
@@ -8,13 +8,21 @@ Download ethwork apk
 [<img src="https://github.com/user-attachments/assets/3811fb3b-3817-4384-b116-5815283964c8" alt="Get it on GitHub" height="80">](https://github.com/BlindZoneApps/ethwork-apk/releases/latest)
 [<img src="https://github.com/user-attachments/assets/9abc74de-aca6-4975-b1c0-8689a881aa21" alt="Get it on Google Play" height="80">](https://play.google.com/store/apps/details?id=com.ddm.ethwork)
 
+## Features
+* All network interfaces in one place, including loopback
+* Interface details: MTU, IP addresses, prefix length, hosts and more
+* Netstat: active network connections and routes
+* Traffic statistics for Wi-Fi and mobile networks
+* Wi-Fi standards and bands supported by your device
+
 ## Screenshots
 <table>
   <tr>
-    <td><img src="assets/screen1.png" alt="Network interfaces"></td>
-    <td><img src="assets/screen2.png" alt="Netstat and connections"></td>
-    <td><img src="assets/screen3.png" alt="Wlan0, lan, eth0"></td>
-	</tr>
+    <td><img src="assets/screen1.png" alt="Network interface details"></td>
+    <td><img src="assets/screen2.png" alt="All network interfaces"></td>
+    <td><img src="assets/screen3.png" alt="Traffic and active routes"></td>
+    <td><img src="assets/screen4.png" alt="Supported Wi-Fi standards and bands"></td>
+  </tr>
 </table>
   
 ## Compatibility
